@@ -71,11 +71,11 @@ Some of these are still just ideas or work in progress. I'll share them when the
       <p>A desktop mascot. Suzu walks around, stands on your windows, plays with a ball, eats, naps, and goes to bed, all on her own.</p>
     </td>
     <td width="50%" valign="top">
-      <img src="https://raw.githubusercontent.com/Lis-louis/shonanschool-status/main/packaging/AppIcon-1024.png" width="48" align="left" alt="">
-      <b><a href="https://github.com/Lis-louis/shonanschool-status">CampusHub</a></b><br>
-      <sub>macOS · Windows · SwiftUI · Electron</sub>
+      <img src="https://raw.githubusercontent.com/Lis-louis/Lis-louis/main/assets/lis-office-icon.png" width="48" align="left" alt="">
+      <b><a href="https://github.com/Lis-louis/lis-office-releases">lis Office</a></b> 🎉 <b>Now released!</b><br>
+      <sub>macOS · Windows · Rust · Tauri</sub>
       <br clear="left">
-      <p>A campus app that brings Moodle assignments, deadlines, and the class timetable together on one screen, with Suzu's artwork.</p>
+      <p>A free office app for documents, spreadsheets, and slides, all in one place. It opens and saves .docx, .xlsx, and .pptx files directly. The app is in Japanese for now, and an English version is on the way. <a href="https://github.com/Lis-louis/lis-office-releases/releases/latest">Download</a></p>
     </td>
   </tr>
 </table>
